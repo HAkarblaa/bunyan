@@ -21,7 +21,7 @@ export const signup = () => dialog('إنشاء حساب',form('register',
     });
   });
 export const forgot = () => dialog('نسيت كلمة المرور',
-  '<p>إذا مسجّل بريد إلكتروني، اكتب بريدك حتى يصلك رابط الاسترجاع. إذا حسابك برقم هاتف فقط، تواصل مع إدارة بنيان.</p>' +
+  '<p>إذا مسجّل بريد إلكتروني، اكتب بريدك حتى يصلك رابط الاسترجاع. إذا حسابك برقم هاتف فقط، تواصل مع إدارة السبطين.</p>' +
   form('forgot',input('البريد الإلكتروني','email','required type="email" autocomplete="email"'),'إرسال رابط الاسترجاع'));
 export const recover = () => dialog('تعيين كلمة مرور جديدة',form('recover',confirmation,'حفظ كلمة المرور'));
 

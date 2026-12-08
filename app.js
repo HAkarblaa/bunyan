@@ -75,7 +75,8 @@ async function reloadCatalog() {
 function drawerMenu() {
   if (!state.db) return;
   drawer.innerHTML = '<div class="dialog-head"><h2>الاختصارات</h2>' + button('×','close-drawer','aria-label="إغلاق"') +
-    '</div><nav class="stack" aria-label="القائمة الجانبية">' + (isAdmin() ? publicNav.concat(adminNav) : publicNav).map(viewButton).join('') + '</nav>';
+    '</div><nav class="stack" aria-label="القائمة الجانبية">' + (isAdmin() ? publicNav.concat(adminNav) : publicNav).map(viewButton).join('') +
+    '<a class="button" href="./privacy-policy.html">سياسة الخصوصية</a></nav>';
   drawer.showModal();
 }
 function filterCatalog() {
@@ -203,7 +204,7 @@ document.addEventListener('submit',async event => {
 
 async function start() {
   if (!configured) {
-    page.innerHTML = '<h1>بنيان</h1><p class="info">الموقع بانتظار تهيئة قاعدة البيانات.</p>';
+    page.innerHTML = '<h1>السبطين</h1><p class="info">الموقع بانتظار تهيئة قاعدة البيانات.</p>';
     document.querySelector('#menu-button').disabled = true;
     return;
   }
@@ -219,7 +220,7 @@ async function start() {
     await render();
     if (recoveryLink && state.profile && !modal.open) recover();
   } catch (error) {
-    page.innerHTML = '<h1>بنيان</h1><p class="info">' + escape(error.message || 'تعذّر الاتصال بالموقع.') + '</p>' +
+    page.innerHTML = '<h1>السبطين</h1><p class="info">' + escape(error.message || 'تعذّر الاتصال بالموقع.') + '</p>' +
       (state.db ? button('إعادة المحاولة','retry') : '<a href="./">إعادة تحميل الصفحة</a>');
   }
 }
