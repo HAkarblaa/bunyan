@@ -4,7 +4,7 @@
 
 ## ربط واجهة بنيان
 
-بعد تهيئة مشروع Supabase باستخدام الحزمة المنفصلة `Bunyan-Supabase.zip`، ضع عنوان المشروع والمفتاح المنشور في `js/config.js`:
+بعد تهيئة مشروع Supabase باستخدام الحزمة المنفصلة `Bunyan-Supabase.zip`، ضع عنوان المشروع والمفتاح المنشور في `config.js`:
 
 - `supabaseUrl` لقيمة **Project URL**.
 - `publishableKey` لقيمة **Publishable key**.
@@ -13,7 +13,7 @@
 
 ## نشر الواجهة
 
-1. ارفع `index.html` و`assets/` و`js/` و`vendor/` وملف `.nojekyll` الموجود مع الحزمة.
+1. ارفع الملفات المستخرجة مباشرةً إلى جذر المستودع. إذا رفعت الملفات سابقاً، حدّث `index.html` و`auth.js` و`leaflet.css` و`README.md`.
 2. داخل المستودع افتح **Settings → Pages** واختَر **Deploy from a branch**.
 3. اختَر **main** و **/ (root)** واضغط **Save**. افتح رابط **Visit site** بعد اكتمال النشر.
 

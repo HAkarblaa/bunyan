@@ -45,7 +45,7 @@ export async function handleAuth(kind,data,client) {
     return 'تم تسجيل الدخول.';
   }
   if (kind === 'forgot') {
-    const redirect = new URL('../index.html',import.meta.url);
+    const redirect = new URL('./index.html',import.meta.url);
     result(await client.auth.resetPasswordForEmail(value('email'),{redirectTo:redirect.href}));
     return 'إذا كان البريد مسجلاً، يصلك رابط التعيين على بريدك.';
   }
